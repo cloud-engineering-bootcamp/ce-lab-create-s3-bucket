@@ -7,8 +7,17 @@ Save all your S3 CLI command outputs here.
 ## Upload Commands
 
 ```bash
-$ aws s3 cp cli-test.txt s3://your-name-bootcamp-demo-2024/
-[Paste output]
+$ aws s3 cp cli-test.txt s3://ericrodriguesborba-bootcamp-demo-2026/
+upload: ./cli-test.txt to s3://ericrodriguesborba-bootcamp-demo-2026/cli-test.txt
+```
+
+---
+
+## Upload Commands
+
+```bash
+$ aws s3 cp cli-test.txt s3://ericrodriguesborba-bootcamp-demo-2026/backups/
+upload: ./cli-test.txt to s3://ericrodriguesborba-bootcamp-demo-2026/backups/cli-test.txt
 ```
 
 ---
@@ -16,17 +25,24 @@ $ aws s3 cp cli-test.txt s3://your-name-bootcamp-demo-2024/
 ## List Commands
 
 ```bash
-$ aws s3 ls s3://your-name-bootcamp-demo-2024/
-[Paste output]
+$ aws s3 ls s3://ericrodriguesborba-bootcamp-demo-2026/
+2026-04-22 14:22:02          0 
+2026-04-22 14:28:46         16 cli-test.txt
 ```
 
 ---
 
-## Sync Commands
+## Download Commands
+```bash
+$ aws s3 cp s3://ericrodriguesborba-bootcamp-demo-2026/cli-test.txt ./downloadsironhack/
+
+download: s3://ericrodriguesborba-bootcamp-demo-2026/cli-test.txt to downloadsironhack/cli-test.txt
+
+```
 
 ```bash
-$ aws s3 sync local-project/ s3://your-name-bootcamp-demo-2024/project/
-[Paste output]
+$ aws s3 cp s3://ericrodriguesborba-bootcamp-demo-2026/images/ ./downloadsironhack/images/ --recursive
+
 ```
 
 ---
@@ -34,6 +50,61 @@ $ aws s3 sync local-project/ s3://your-name-bootcamp-demo-2024/project/
 ## Delete Commands
 
 ```bash
-$ aws s3 rm s3://your-name-bootcamp-demo-2024/cli-test.txt
-[Paste output]
+$ aws s3 rm s3://ericrodriguesborba-bootcamp-demo-2026/cli-test.txt
+
+delete: s3://ericrodriguesborba-bootcamp-demo-2026/cli-test.txt
 ```
+
+```bash
+aws s3 rm s3://ericrodriguesborba-bootcamp-demo-2026/backups/ --recursive
+
+delete: s3://ericrodriguesborba-bootcamp-demo-2026/backups/cli-test.txt
+delete: s3://ericrodriguesborba-bootcamp-demo-2026/backups/
+```
+
+---
+
+## Sync Commands
+
+```bash
+aws s3 sync local-project/ s3://ericrodriguesborba-bootcamp-demo-2026/project/
+
+upload: local-project/.DS_Store to s3://ericrodriguesborba-bootcamp-demo-2026/project/.DS_Store
+upload: local-project/assets/index.html to s3://ericrodriguesborba-bootcamp-demo-2026/project/assets/index.html
+upload: local-project/docs/README.md to s3://ericrodriguesborba-bootcamp-demo-2026/project/docs/README.md
+upload: local-project/src/app.js to s3://ericrodriguesborba-bootcamp-demo-2026/project/src/app.js
+```
+
+```bash
+aws s3 ls s3://ericrodriguesborba-bootcamp-demo-2026/project/ --recursive
+
+
+2026-04-22 15:02:19       6148 project/.DS_Store
+2026-04-22 15:02:20         11 project/assets/index.html
+2026-04-22 15:02:20         16 project/docs/README.md
+2026-04-22 15:02:20         22 project/src/app.js
+
+```
+
+```bash
+aws s3 sync local-project/ s3://ericrodriguesborba-bootcamp-demo-2026/project/
+
+
+
+upload: local-project/src/app.js to s3://ericrodriguesborba-bootcamp-demo-2026/project/src/app.js
+
+```
+
+---
+
+aws cloudwatch get-metric-statistics \
+  --namespace AWS/S3 \
+  --metric-name BucketSizeBytes \
+  --dimensions Name=BucketName,Value=ericrodriguesborba-bootcamp-demo-2026 \
+  Name=StorageType,Value=StandardStorage \
+  --start-time $(date -u -d '7 days ago' +%Y-%m-%dT%H:%M:%S) \
+  --end-time $(date -u +%Y-%m-%dT%H:%M:%S) \
+  --period 86400 \
+  --statistics Average
+
+

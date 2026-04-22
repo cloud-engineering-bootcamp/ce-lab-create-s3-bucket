@@ -1,13 +1,13 @@
 # Create S3 Bucket Lab - Solution
 
-**Student Name:** [Your Name]  
-**Date:** [Date]
+**Student Name:** [Eric Rodrigues Borba]  
+**Date:** [22/04/2026]
 
 ---
 
 ## Exercise 1: Bucket Creation
 
-**Bucket Name:** [your-name-bootcamp-demo-2024]  
+**Bucket Name:** [ericrodriguesborba-bootcamp-demo-2026]  
 **Region:** [us-east-1]
 
 ![Bucket Created](screenshots/bucket-created.png)
@@ -17,9 +17,9 @@
 ## Exercise 2: Object Uploads
 
 ### Files Uploaded:
-1. [File 1 name and type]
-2. [File 2 name and type]
-3. [File 3 name and type]
+1. [WhatsApp Image 2026-03-26 at 17.40.25.jpeg]
+2. [CV_EricBorba__AI_Engineer__Resumake (3).pdf]
+3. [README.txt]
 
 ### Folder Structure:
 ![Folder Structure](screenshots/folder-structure.png)
@@ -35,12 +35,12 @@
 
 ## Exercise 3: Storage Classes
 
-![Storage Classes](screenshots/storage-classes.png)
+![Storage Classes 1](screenshots/storage-classes1.png)
+![Storage Classes 2](screenshots/storage-classes2.png)
 
 **Storage Classes Used:**
-- Standard: [Number] objects
-- Standard-IA: [Number] objects
-- Intelligent-Tiering: [Number] objects
+- Standard-IA: [1] objects
+- Intelligent-Tiering: [2] objects
 
 ---
 
@@ -80,8 +80,8 @@
 
 ![Synced Files](screenshots/synced-files.png)
 
-**Files Synced:** [Number]  
-**Total Size:** [Size]
+**Files Synced:** [3]  
+**Total Size:** [51B]
 
 ---
 
@@ -93,6 +93,8 @@
 - Total objects: [X]
 - Total size: [X GB]
 - Storage class distribution: [Details]
+
+ "BucketSizeBytes is a daily storage metric — it only shows up if the bucket has been around for at least a day with data in it. "
 
 ---
 
@@ -106,6 +108,11 @@
 - [x] Transition to Glacier: 90 days
 - [x] Delete: 365 days
 
+**Inventory Configuration:**
+
+![Inventory Configuration](screenshots/inventory-configuration.png)
+
+
 ---
 
 ## CLI Outputs
@@ -117,24 +124,24 @@ See `cli-outputs.txt` for all command outputs.
 ## Reflection
 
 **What did you learn about S3?**
-[Your answer]
+I didn't know S3 could be used to host static websites directly, which was a nice surprise. I also learned how important it is to attach the right bucket policies to control access, and that S3 offers different storage classes (like Standard, Glacier, and Intelligent-Tiering) depending on how often you need your data. On top of that, I got familiar with object versioning to keep track of file changes over time and how to enable encryption to keep stored data secure.
 
 **When would you use different storage classes?**
-[Your answer]
+I would use S3 Standard for files that need to be accessed frequently, like assets for an active application, and switch to Standard-IA or Glacier for things like old logs or backups that I rarely touch but still need to keep around. It really comes down to how often you need the data and how much you want to spend, since the less accessible classes are significantly cheaper for storage.
 
 ---
 
 ## Checklist
 
-- [ ] Bucket created
-- [ ] Objects uploaded (console and CLI)
-- [ ] Folders created
-- [ ] Storage classes configured
-- [ ] Versioning enabled and tested
-- [ ] Encryption enabled
-- [ ] Tags added
-- [ ] Sync completed
-- [ ] All screenshots captured
-- [ ] Bucket cleaned up (deleted)
+- [x] Bucket created
+- [x] Objects uploaded (console and CLI)
+- [x] Folders created
+- [x] Storage classes configured
+- [x] Versioning enabled and tested
+- [x] Encryption enabled
+- [x] Tags added
+- [x] Sync completed
+- [x] All screenshots captured
+- [x] Bucket cleaned up (deleted)
 
-**Completed By:** [Your Name]
+**Completed By:** [Eric Rodrigues Borba]
