@@ -1,7 +1,7 @@
 # Create S3 Bucket Lab - Solution
 
-**Student Name:** [Your Name]  
-**Date:** [Date]
+**Student Name:** Guangzheng Li
+**Date:** 22/04/2026
 
 ---
 
@@ -17,9 +17,9 @@
 ## Exercise 2: Object Uploads
 
 ### Files Uploaded:
-1. [File 1 name and type]
-2. [File 2 name and type]
-3. [File 3 name and type]
+1. bucket-test.pdf
+2. bucket-test.png
+3. bucket-test.txt
 
 ### Folder Structure:
 ![Folder Structure](screenshots/folder-structure.png)
@@ -38,9 +38,9 @@
 ![Storage Classes](screenshots/storage-classes.png)
 
 **Storage Classes Used:**
-- Standard: [Number] objects
-- Standard-IA: [Number] objects
-- Intelligent-Tiering: [Number] objects
+- Standard: 6 objects
+- Standard-IA: 0 objects
+- Intelligent-Tiering: 1 objects
 
 ---
 
@@ -50,7 +50,7 @@
 ![Versioning Enabled](screenshots/versioning-enabled.png)
 ![Versions List](screenshots/versions.png)
 
-**Number of versions created:** [X]
+**Number of versions created:** 2
 
 ### Encryption:
 ![Encryption Enabled](screenshots/encryption-enabled.png)
@@ -117,10 +117,10 @@ See `cli-outputs.txt` for all command outputs.
 ## Reflection
 
 **What did you learn about S3?**
-[Your answer]
+I learned that Amazon S3 is a scalable object storage service where every file is stored as a Key-Value pair with a globally unique name. It provides high accessibility via URLs and offers robust metadata management through system and user-defined tags.
 
 **When would you use different storage classes?**
-[Your answer]
+Storage classes are used to optimize costs based on data access patterns and retention needs. For instance, Standard is for active data, Standard-IA is for infrequent access, and Glacier is for long-term archiving, allowing a balance between performance and budget.
 
 ---
 
@@ -137,4 +137,4 @@ See `cli-outputs.txt` for all command outputs.
 - [ ] All screenshots captured
 - [ ] Bucket cleaned up (deleted)
 
-**Completed By:** [Your Name]
+**Completed By:** Guangzheng Li
