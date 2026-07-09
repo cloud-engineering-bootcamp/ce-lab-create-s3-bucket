@@ -8,7 +8,7 @@ Save all your S3 CLI command outputs here.
 
 ```bash
 $ aws s3 cp cli-test.txt s3://adnan-bootcamp-demo-2026/
-[Paste output]
+
 upload: ./cli-test.txt to s3://adnan-bootcamp-demo-2026/cli-test.txt
 
 ---
@@ -17,7 +17,7 @@ upload: ./cli-test.txt to s3://adnan-bootcamp-demo-2026/cli-test.txt
 
 ```bash
 $ aws s3 ls s3://adnan-bootcamp-demo-2026/
-[Paste output]
+
                            PRE backups/
                            PRE documents/
                            PRE images/
@@ -32,7 +32,7 @@ $ aws s3 ls s3://adnan-bootcamp-demo-2026/
 
 ```bash
 $ aws s3 sync local-project/ s3://adnan-bootcamp-demo-2026/project/
-[Paste output]
+
 ```
 
 ---
@@ -41,5 +41,5 @@ $ aws s3 sync local-project/ s3://adnan-bootcamp-demo-2026/project/
 
 ```bash
 $ aws s3 rm s3://adnan-bootcamp-demo-2026/cli-test.txt
-[Paste output]
+
 delete: s3://adnan-bootcamp-demo-2026/cli-test.txt
