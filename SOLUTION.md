@@ -1,13 +1,13 @@
 # Create S3 Bucket Lab - Solution
 
-**Student Name:** [Your Name]  
-**Date:** [Date]
+**Student Name:** Faramarz Karamizadeh 
+**Date:** 09.07.2026
 
 ---
 
 ## Exercise 1: Bucket Creation
 
-**Bucket Name:** [your-name-bootcamp-demo-2024]  
+**Bucket Name:** [faramarz-bootcamp-demo-2024]  
 **Region:** [us-east-1]
 
 ![Bucket Created](screenshots/bucket-created.png)
@@ -38,9 +38,9 @@
 ![Storage Classes](screenshots/storage-classes.png)
 
 **Storage Classes Used:**
-- Standard: [Number] objects
-- Standard-IA: [Number] objects
-- Intelligent-Tiering: [Number] objects
+- Standard: [1] objects
+- Standard-IA: [1] objects
+- Intelligent-Tiering: [1] objects
 
 ---
 
@@ -50,7 +50,7 @@
 ![Versioning Enabled](screenshots/versioning-enabled.png)
 ![Versions List](screenshots/versions.png)
 
-**Number of versions created:** [X]
+**Number of versions created:** [2]
 
 ### Encryption:
 ![Encryption Enabled](screenshots/encryption-enabled.png)
@@ -80,8 +80,8 @@
 
 ![Synced Files](screenshots/synced-files.png)
 
-**Files Synced:** [Number]  
-**Total Size:** [Size]
+**Files Synced:** [3]  
+**Total Size:** [52]
 
 ---
 
@@ -90,8 +90,8 @@
 ![Bucket Metrics](screenshots/bucket-metrics.png)
 
 **Bucket Statistics:**
-- Total objects: [X]
-- Total size: [X GB]
+- Total objects: [ ] because Bucket is new
+- Total size: [  GB]
 - Storage class distribution: [Details]
 
 ---
@@ -117,24 +117,25 @@ See `cli-outputs.txt` for all command outputs.
 ## Reflection
 
 **What did you learn about S3?**
-[Your answer]
+Amazon S3 offers different Storage Classes designed for various use cases based on how often you need to access your data. The main types include S3 Standard for frequently accessed data, S3 Intelligent-Tiering for automatic cost savings on data with changing access patterns, S3 Standard-IA (Infrequent Access) for less active data, and S3 Glacier for low-cost long-term archiving and backups.
+I learned that the BucketSizeBytes metric in Amazon S3 updates only once every 24 hours, which often causes empty datapoint outputs for newly created buckets. Additionally, querying these metrics requires exact case-sensitive dimensions and matching AWS regions to retrieve data successfully.
 
 **When would you use different storage classes?**
-[Your answer]
+I choose an S3 storage class based on two main factors: how often I access the data and how quickly I need to retrieve it. Choosing the right one optimizes your AWS costs.
 
 ---
 
 ## Checklist
 
-- [ ] Bucket created
-- [ ] Objects uploaded (console and CLI)
-- [ ] Folders created
-- [ ] Storage classes configured
-- [ ] Versioning enabled and tested
-- [ ] Encryption enabled
-- [ ] Tags added
-- [ ] Sync completed
-- [ ] All screenshots captured
-- [ ] Bucket cleaned up (deleted)
+- [x ] Bucket created
+- [x ] Objects uploaded (console and CLI)
+- [x ] Folders created
+- [x ] Storage classes configured
+- [x ] Versioning enabled and tested
+- [x ] Encryption enabled
+- [x ] Tags added
+- [x ] Sync completed
+- [x ] All screenshots captured
+- [x ] Bucket cleaned up (deleted)
 
-**Completed By:** [Your Name]
+**Completed By:** Faramarz Karamizadeh

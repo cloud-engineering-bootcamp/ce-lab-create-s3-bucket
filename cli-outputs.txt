@@ -7,8 +7,8 @@ Save all your S3 CLI command outputs here.
 ## Upload Commands
 
 ```bash
-$ aws s3 cp cli-test.txt s3://your-name-bootcamp-demo-2024/
-[Paste output]
+$ aws s3 cp cli-test.txt s3://faramarz-bootcamp-demo-2024/
+upload: .\cli-test.txt to s3://faramarz-bootcamp-demo-2024/cli-test.txt
 ```
 
 ---
@@ -16,8 +16,14 @@ $ aws s3 cp cli-test.txt s3://your-name-bootcamp-demo-2024/
 ## List Commands
 
 ```bash
-$ aws s3 ls s3://your-name-bootcamp-demo-2024/
-[Paste output]
+$ aws s3 ls s3://faramarz-bootcamp-demo-2024/
+ PRE backups/
+                           PRE documents/
+                           PRE images/
+2026-07-09 10:53:11    3170316 Microsoft Azure .png
+2026-07-09 10:53:10     669237 Microsoft-Azure.pdf
+2026-07-09 10:58:55         54 cli-test.txt
+2026-07-09 10:51:36         12 dataexample.txt
 ```
 
 ---
@@ -25,8 +31,19 @@ $ aws s3 ls s3://your-name-bootcamp-demo-2024/
 ## Sync Commands
 
 ```bash
-$ aws s3 sync local-project/ s3://your-name-bootcamp-demo-2024/project/
-[Paste output]
+$ aws s3 sync local-project/ s3://faramarz-bootcamp-demo-2024/project/
+
+upload: local-project/assets/index.html to s3://faramarz-bootcamp-demo-2024/project/assets/index.html
+upload: local-project/docs/README.md to s3://faramarz-bootcamp-demo-2024/project/docs/README.md
+upload: local-project/src/app.js to s3://faramarz-bootcamp-demo-2024/project/src/app.js
+~ $ aws s3 ls s3://faramarz-bootcamp-demo-2024/project/ --recursive 
+2026-07-09 10:10:28         14 project/assets/index.html
+2026-07-09 10:10:29         16 project/docs/README.md
+2026-07-09 10:10:29         22 project/src/app.js
+~ $ echo "console.log('Updated');" > local-project/src/app.js
+~ $ aws s3 sync local-project/ s3://faramarz-bootcamp-demo-2024/project/
+upload: local-project/src/app.js to s3://faramarz-bootcamp-demo-2024/project/src/app.js
+~ $ 
 ```
 
 ---
@@ -34,6 +51,8 @@ $ aws s3 sync local-project/ s3://your-name-bootcamp-demo-2024/project/
 ## Delete Commands
 
 ```bash
-$ aws s3 rm s3://your-name-bootcamp-demo-2024/cli-test.txt
-[Paste output]
+$ aws s3 rm s3://faramarz-bootcamp-demo-2024/cli-test.txt
+delete: s3://faramarz-bootcamp-demo-2024/backups/
+delete: s3://faramarz-bootcamp-demo-2024/backups/cli-test.txt
+~ $ 
 ```
