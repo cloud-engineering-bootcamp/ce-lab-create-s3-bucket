@@ -1,13 +1,13 @@
 # Create S3 Bucket Lab - Solution
 
-**Student Name:** [Your Name]  
-**Date:** [Date]
+**Student Name:** Adnan Nooruddin
+**Date:** 09.07.2026
 
 ---
 
 ## Exercise 1: Bucket Creation
 
-**Bucket Name:** [your-name-bootcamp-demo-2024]  
+**Bucket Name:** [adnan-bootcamp-demo-2026]  
 **Region:** [us-east-1]
 
 ![Bucket Created](screenshots/bucket-created.png)
@@ -17,17 +17,17 @@
 ## Exercise 2: Object Uploads
 
 ### Files Uploaded:
-1. [File 1 name and type]
-2. [File 2 name and type]
-3. [File 3 name and type]
+1. AdnanNooruddin_Resume.pdf
+2. test.txt
+3. homemade_food_cricket_poster.png
 
 ### Folder Structure:
 ![Folder Structure](screenshots/folder-structure.png)
 
 **Folders Created:**
-- images/
-- documents/
-- backups/
+- images/aws-cli-version.png
+- documents/CoverLetter_ESE.pdf
+- backups/cli-test.txt
 
 ![Files Uploaded](screenshots/files-uploaded.png)
 
@@ -69,10 +69,10 @@
 ## Exercise 5: Download/Delete
 
 **Operations Completed:**
-- [x] Downloaded object via console
-- [x] Downloaded object via CLI
-- [x] Deleted object via console
-- [x] Deleted object via CLI
+- ✅ Downloaded object via console
+- ✅ Downloaded object via CLI
+- ✅ Deleted object via console
+- ✅ Deleted object via CLI
 
 ---
 
@@ -80,8 +80,8 @@
 
 ![Synced Files](screenshots/synced-files.png)
 
-**Files Synced:** [Number]  
-**Total Size:** [Size]
+**Files Synced:** 3  
+**Total Size:** 58 B
 
 ---
 
@@ -117,24 +117,24 @@ See `cli-outputs.txt` for all command outputs.
 ## Reflection
 
 **What did you learn about S3?**
-[Your answer]
+I learned that S3 is a highly scalable and secure object storage service where data is stored as objects inside buckets. 
 
 **When would you use different storage classes?**
-[Your answer]
+I would choose S3 storage classes based on data access frequency and cost requirements. Frequently accessed data uses S3 Standard, rarely accessed data uses Infrequent Access classes, and long-term archival data uses Glacier classes to reduce storage costs.
 
 ---
 
 ## Checklist
 
-- [ ] Bucket created
-- [ ] Objects uploaded (console and CLI)
-- [ ] Folders created
-- [ ] Storage classes configured
-- [ ] Versioning enabled and tested
-- [ ] Encryption enabled
-- [ ] Tags added
-- [ ] Sync completed
-- [ ] All screenshots captured
-- [ ] Bucket cleaned up (deleted)
+- ✅  Bucket created
+- ✅  Objects uploaded (console and CLI)
+- ✅  Folders created
+- ✅  Storage classes configured
+- ✅  Versioning enabled and tested
+- ✅  Encryption enabled
+- ✅  Tags added
+- ✅  Sync completed
+- ✅  All screenshots captured
+- ✅ Bucket cleaned up (deleted)
 
-**Completed By:** [Your Name]
+**Completed By:** Adnan Nooruddin
