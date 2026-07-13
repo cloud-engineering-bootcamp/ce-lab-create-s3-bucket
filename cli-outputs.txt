@@ -7,8 +7,8 @@ Save all your S3 CLI command outputs here.
 ## Upload Commands
 
 ```bash
-$ aws s3 cp cli-test.txt s3://your-name-bootcamp-demo-2024/
-[Paste output]
+$ aws s3 cp cli-test.txt s3://julio-aldana-bootcamp-demo-2026/
+upload: .\cli-test.txt to s3://julio-aldana-bootcamp-demo-2026/cli-test.txt
 ```
 
 ---
@@ -16,8 +16,16 @@ $ aws s3 cp cli-test.txt s3://your-name-bootcamp-demo-2024/
 ## List Commands
 
 ```bash
-$ aws s3 ls s3://your-name-bootcamp-demo-2024/
-[Paste output]
+$ aws s3 ls s3://julio-aldana-bootcamp-demo-2026/
+                           PRE backups/
+                           PRE documents/
+                           PRE images/
+2026-07-13 10:55:48   45523779 3_11_Extended_Kalman_Filter.mov
+2026-07-13 10:41:39          0 README.txt.txt
+2026-07-13 10:57:33     290629 Resume.pdf
+2026-07-13 11:15:39         36 cli-test.txt
+2026-07-13 10:41:38       1007 logo.png
+2026-07-13 11:00:17          9 version-test.txt.txt
 ```
 
 ---
@@ -25,8 +33,24 @@ $ aws s3 ls s3://your-name-bootcamp-demo-2024/
 ## Sync Commands
 
 ```bash
-$ aws s3 sync local-project/ s3://your-name-bootcamp-demo-2024/project/
-[Paste output]
+$ aws s3 sync local-project/ s3://julio-aldana-bootcamp-demo-2026/project/
+upload: local-project\assets\index.html to s3://julio-aldana-bootcamp-demo-2026/project/assets/index.html
+upload: local-project\src\app.js to s3://julio-aldana-bootcamp-demo-2026/project/src/app.js
+upload: local-project\docs\README.md to s3://julio-aldana-bootcamp-demo-2026/project/docs/README.md
+```
+
+---
+
+## Download Commands
+
+```bash
+$ aws s3 cp s3://julio-aldana-bootcamp-demo-2026/images/ ./downdloads/images/ --recursive
+download: s3://julio-aldana-bootcamp-demo-2026/images/image.png to downdloads\images\image.png
+```
+
+```bash
+$ aws s3 cp s3://julio-aldana-bootcamp-demo-2026/cli-test.txt ./downloads/               
+download: s3://julio-aldana-bootcamp-demo-2026/cli-test.txt to .\downloads
 ```
 
 ---
@@ -34,6 +58,6 @@ $ aws s3 sync local-project/ s3://your-name-bootcamp-demo-2024/project/
 ## Delete Commands
 
 ```bash
-$ aws s3 rm s3://your-name-bootcamp-demo-2024/cli-test.txt
-[Paste output]
+$ aws s3 rm s3://julio-aldana-bootcamp-demo-2026/cli-test.txt
+delete: s3://julio-aldana-bootcamp-demo-2026/cli-test.txt
 ```
