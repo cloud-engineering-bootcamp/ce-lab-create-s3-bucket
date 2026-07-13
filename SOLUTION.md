@@ -1,13 +1,13 @@
 # Create S3 Bucket Lab - Solution
 
-**Student Name:** [Your Name]  
-**Date:** [Date]
+**Student Name:** Julio Aldana 
+**Date:** 07/13/2026
 
 ---
 
 ## Exercise 1: Bucket Creation
 
-**Bucket Name:** [your-name-bootcamp-demo-2024]  
+**Bucket Name:** julio-aldana-bootcamp-demo-2026  
 **Region:** [us-east-1]
 
 ![Bucket Created](screenshots/bucket-created.png)
@@ -17,9 +17,9 @@
 ## Exercise 2: Object Uploads
 
 ### Files Uploaded:
-1. [File 1 name and type]
-2. [File 2 name and type]
-3. [File 3 name and type]
+1. README.txt
+2. Resume.pdf
+3. logo.png
 
 ### Folder Structure:
 ![Folder Structure](screenshots/folder-structure.png)
@@ -38,9 +38,9 @@
 ![Storage Classes](screenshots/storage-classes.png)
 
 **Storage Classes Used:**
-- Standard: [Number] objects
-- Standard-IA: [Number] objects
-- Intelligent-Tiering: [Number] objects
+- Standard: 3 objects
+- Standard-IA: 1 objects
+- Intelligent-Tiering: 1 objects
 
 ---
 
@@ -50,7 +50,7 @@
 ![Versioning Enabled](screenshots/versioning-enabled.png)
 ![Versions List](screenshots/versions.png)
 
-**Number of versions created:** [X]
+**Number of versions created:** 2
 
 ### Encryption:
 ![Encryption Enabled](screenshots/encryption-enabled.png)
@@ -80,8 +80,8 @@
 
 ![Synced Files](screenshots/synced-files.png)
 
-**Files Synced:** [Number]  
-**Total Size:** [Size]
+**Files Synced:** 3  
+**Total Size:** 3
 
 ---
 
@@ -90,9 +90,9 @@
 ![Bucket Metrics](screenshots/bucket-metrics.png)
 
 **Bucket Statistics:**
-- Total objects: [X]
-- Total size: [X GB]
-- Storage class distribution: [Details]
+- Total objects: 0
+- Total size: 0
+- Storage class distribution: No metrics since it is updated until first 24 hours have passed
 
 ---
 
@@ -117,24 +117,24 @@ See `cli-outputs.txt` for all command outputs.
 ## Reflection
 
 **What did you learn about S3?**
-[Your answer]
+It is a service that manage the storage of any file. 
 
 **When would you use different storage classes?**
-[Your answer]
+When I want different types of files in my project in the same bucket, but with differente usage frequency
 
 ---
 
 ## Checklist
 
-- [ ] Bucket created
-- [ ] Objects uploaded (console and CLI)
-- [ ] Folders created
-- [ ] Storage classes configured
-- [ ] Versioning enabled and tested
-- [ ] Encryption enabled
-- [ ] Tags added
-- [ ] Sync completed
-- [ ] All screenshots captured
-- [ ] Bucket cleaned up (deleted)
+- [X] Bucket created
+- [X] Objects uploaded (console and CLI)
+- [X] Folders created
+- [X] Storage classes configured
+- [X] Versioning enabled and tested
+- [X] Encryption enabled
+- [X] Tags added
+- [X] Sync completed
+- [X] All screenshots captured
+- [X] Bucket cleaned up (deleted)
 
-**Completed By:** [Your Name]
+**Completed By:** Julio Aldana
